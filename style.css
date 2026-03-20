@@ -60,3 +60,33 @@ body {
   content: "➤ ";
   color: #00ffcc;
 }
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.content {
+  animation: fadeIn 1s ease-in;
+}
+
+/* Animação 2 - pulsar no cabeçalho */
+@keyframes pulse {
+  0% {
+    background-color: #333;
+  }
+  50% {
+    background-color: #555;
+  }
+  100% {
+    background-color: #333;
+  }
+}
+
+.header {
+  animation: pulse 3s infinite;
+}
