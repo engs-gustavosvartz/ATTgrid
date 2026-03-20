@@ -40,3 +40,23 @@ body {
   align-items: center;
   justify-content: center;
 }
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sidebar li:hover {
+  background: #666;
+}
+
+.sidebar li::before {
+  content: "➤ ";
+  color: #00ffcc;
+}
